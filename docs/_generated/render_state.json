@@ -8,9 +8,9 @@
       "output_path": "docs/reference/env_contract.generated.md",
       "block_id": null,
       "source_hashes": {
-        "contracts/runtime/env_contract_registry.yaml": "c2cc78fda018fed4f7e7bdda4aff42634e19e2f54ab6f9d4abd8334d413b89e3"
+        "contracts/runtime/env_contract_registry.yaml": "ac5d2384cb5a4e5c409c109abdd2bbb87cb6b11e004ff4fa109c856ded87e835"
       },
-      "output_hash": "bb34dd6f5edb4abe14ada1fcfc414a26c10c6ee7a24a9cb7bf5b96df019f9e16"
+      "output_hash": "a720c0dee989b121c67ac8f683978adb7f313fcab2add7339fdbf7bd39fab33f"
     },
     {
       "id": "required-checks-matrix",
@@ -19,7 +19,7 @@
       "output_path": "docs/required_checks_matrix.md",
       "block_id": null,
       "source_hashes": {
-        ".github/workflows/ci.yml": "ca9aba257f6ca2e4e38feef96767e43f47198ad00e09e7e65b637fda95faa6f5",
+        ".github/workflows/ci.yml": "bd28a3aabc0abf38a0eb8aebdcf93df128bd01fb59cf0328e02454a5e1f3d65c",
         "contracts/governance/required_checks_policy.yaml": "51f9e8cb17df93c3912ae719a6ba95b74f2c666b6b11c79e1728f7002fb3e3b3"
       },
       "output_hash": "76db4927da6c20357d86b7b0d5f9efbcd12120beeb75a5bfc5c18468624f1e49"
@@ -31,7 +31,7 @@
       "output_path": "docs/reference/web_api_routes.generated.md",
       "block_id": null,
       "source_hashes": {
-        "contracts/api/web_api.openapi.yaml": "c97830844b65fd8f76cd23688187ca8648835d787d1819045882dea01e1d7b64"
+        "contracts/api/web_api.openapi.yaml": "dce2f2fc4ee1d67b64af56ff50036150501d12ab4af30e7e74abdc45cebb45c8"
       },
       "output_hash": "2bba2f20891f2bdb3b03c33f824ceba8afd2973c3a8a5946b8cc5c4533809b0c"
     },
@@ -42,13 +42,13 @@
       "output_path": "docs/reference/runtime_topology.generated.md",
       "block_id": null,
       "source_hashes": {
-        "ops/compose/docker-compose.yml": "9f3f0a6047c30cc93374b41a2b0acbf5563b5b461812efac90e4e6e9da9a693c",
-        "contracts/governance/governance.defaults.env": "cddb6b33f746b32509f8a49af1f11bef945d0eeaf060028da41c726127d68660",
-        "pyproject.toml": "d12c2c415c3900d81c888e91d3a8ec1af88af96a701c6de801c37a1e52b4a495",
-        "package.json": "4b9bfb8aac66c5c9101b56af866932d5a27a2b1b912b01439905155a09cd6827",
-        ".env.example": "32a60792624cd36eb5992b34d9c67c6e6e2a0971a45f3a48370f3b0b720b0aa8"
+        "ops/compose/docker-compose.yml": "dc3cb5483888db244debbdbfe1a770ba0f4a95cc203385b72597171f9b4bb250",
+        "contracts/governance/governance.defaults.env": "a8208b76e93b1f3f083cec62fb3803c7fd8552064a5c9c7c7bdf6b84a63e2c6c",
+        "pyproject.toml": "7ec70d6add21fd175aae9983a90cb4bb8c9a3530946dfbfcd869ce925e390d78",
+        "package.json": "a65c3c54809fc1ace3b9105152c987ff8bd0d39daf20bc40cee7bec0448d17f0",
+        ".env.example": "3d68516d4c3d851b44d9602659073de2b3184a433dce8ab273ec6411cac5b3d4"
       },
-      "output_hash": "35f928f34d5157b2764465e28ea00c4e234354342d4d26cc1164f9231eebf20d"
+      "output_hash": "980b0cd0813436f919bca84df70c99ebb0ec5a9b17ef84f7ffaa830c314681a9"
     },
     {
       "id": "governance-truth-reference",
@@ -57,13 +57,13 @@
       "output_path": "docs/reference/governance_truth.generated.md",
       "block_id": null,
       "source_hashes": {
-        "contracts/governance/done_signal_policy.yaml": "16e2fc2add45a68406d6a6077ed7b912fe2406905bf1ff68e967bceeda4bd83c",
-        "contracts/governance/public_readiness_policy.yaml": "fc5821ecc62249926ee5e282d114b63eb844d39e4ec408f8673a7bc162d5ad39",
+        "contracts/governance/done_signal_policy.yaml": "a6b365c662ab50403583d450b49b793f9139e80d00408d34eb2575bdd23f19da",
+        "contracts/governance/public_readiness_policy.yaml": "78970d5d1de5062c3a24e849ef8d784d91a8d7fd08058a366a0f3a93f77fc387",
         "contracts/governance/required_checks_policy.yaml": "51f9e8cb17df93c3912ae719a6ba95b74f2c666b6b11c79e1728f7002fb3e3b3",
-        ".github/workflows/ci.yml": "ca9aba257f6ca2e4e38feef96767e43f47198ad00e09e7e65b637fda95faa6f5",
-        ".github/workflows/pre-commit.yml": "ed0082256d36108f1bdb3d6c66f6f9805295a4f7f738465b0092d0b3fe0199ed",
-        ".github/workflows/live-integration.yml": "87a1d413bc8d92d2103b5d4a6e19cfcb85fdb30e9e753b88a3267607a41d2b92",
-        ".github/workflows/mutation-manual.yml": "c892aa745b913f37a4662e51ecf0c2013dc32faecd1c97d4a59f2d1e808fb101"
+        ".github/workflows/ci.yml": "bd28a3aabc0abf38a0eb8aebdcf93df128bd01fb59cf0328e02454a5e1f3d65c",
+        ".github/workflows/pre-commit.yml": "a0fe1ce10403d06337c179cea08c3b6dc4af4f4338b7ebcae6ef49c044135fd0",
+        ".github/workflows/live-integration.yml": "e2e3197d6bb824f2d6fc847e3a3c3469bbabc1f639e605e242eb286674caf184",
+        ".github/workflows/mutation-manual.yml": "18b357d9b3c4f71612bbd6a1dd657efb8c93a0ed52127a83bd3397fef6e966e9"
       },
       "output_hash": "fa8b6fe93898b373d52e412d172e93daf7ff7ed50e4b3f29c0c89bb65b6de0c4"
     },
@@ -74,9 +74,9 @@
       "output_path": "README.md",
       "block_id": "root-web-api-routes",
       "source_hashes": {
-        "contracts/api/web_api.openapi.yaml": "c97830844b65fd8f76cd23688187ca8648835d787d1819045882dea01e1d7b64"
+        "contracts/api/web_api.openapi.yaml": "dce2f2fc4ee1d67b64af56ff50036150501d12ab4af30e7e74abdc45cebb45c8"
       },
-      "output_hash": "52a2f027fcd3223d465bdebc88a4dbe70231040cf05ade1c9d53a0f45caedfde"
+      "output_hash": "c4e281b64d6670b93b612798a5a4043e40beadba2b3191509f2696d1e31e0627"
     },
     {
       "id": "root-runtime-topology",
@@ -85,13 +85,13 @@
       "output_path": "README.md",
       "block_id": "root-runtime-topology",
       "source_hashes": {
-        "ops/compose/docker-compose.yml": "9f3f0a6047c30cc93374b41a2b0acbf5563b5b461812efac90e4e6e9da9a693c",
-        "contracts/governance/governance.defaults.env": "cddb6b33f746b32509f8a49af1f11bef945d0eeaf060028da41c726127d68660",
-        "pyproject.toml": "d12c2c415c3900d81c888e91d3a8ec1af88af96a701c6de801c37a1e52b4a495",
-        "package.json": "4b9bfb8aac66c5c9101b56af866932d5a27a2b1b912b01439905155a09cd6827",
-        ".env.example": "32a60792624cd36eb5992b34d9c67c6e6e2a0971a45f3a48370f3b0b720b0aa8"
+        "ops/compose/docker-compose.yml": "dc3cb5483888db244debbdbfe1a770ba0f4a95cc203385b72597171f9b4bb250",
+        "contracts/governance/governance.defaults.env": "a8208b76e93b1f3f083cec62fb3803c7fd8552064a5c9c7c7bdf6b84a63e2c6c",
+        "pyproject.toml": "7ec70d6add21fd175aae9983a90cb4bb8c9a3530946dfbfcd869ce925e390d78",
+        "package.json": "a65c3c54809fc1ace3b9105152c987ff8bd0d39daf20bc40cee7bec0448d17f0",
+        ".env.example": "3d68516d4c3d851b44d9602659073de2b3184a433dce8ab273ec6411cac5b3d4"
       },
-      "output_hash": "52a2f027fcd3223d465bdebc88a4dbe70231040cf05ade1c9d53a0f45caedfde"
+      "output_hash": "c4e281b64d6670b93b612798a5a4043e40beadba2b3191509f2696d1e31e0627"
     },
     {
       "id": "root-ci-governance-summary",
@@ -100,13 +100,13 @@
       "output_path": "README.md",
       "block_id": "root-ci-governance-summary",
       "source_hashes": {
-        ".github/workflows/ci.yml": "ca9aba257f6ca2e4e38feef96767e43f47198ad00e09e7e65b637fda95faa6f5",
-        ".github/workflows/reusable-build-runtime-image.yml": "0b79722ad922ec45ce8eb62c2466834855aebb9915f86a8ff65a25b71ebf5793",
-        ".github/workflows/nightly-drift-audit.yml": "485f3ee338c8c951e92047ff1bf600379eebb8a3265c1ded542bd95caad7770c",
+        ".github/workflows/ci.yml": "bd28a3aabc0abf38a0eb8aebdcf93df128bd01fb59cf0328e02454a5e1f3d65c",
+        ".github/workflows/reusable-build-runtime-image.yml": "9016ea2a780a06a2e2e22be26c847b363aad85e5c327a0a8d1d9510e4e45c4f7",
+        ".github/workflows/nightly-drift-audit.yml": "889d0e380b7f654051d9f739ae8b1be29b99ce7f3096197e1a8b1ef549c5d8d3",
         "contracts/governance/required_checks_policy.yaml": "51f9e8cb17df93c3912ae719a6ba95b74f2c666b6b11c79e1728f7002fb3e3b3",
-        "package.json": "4b9bfb8aac66c5c9101b56af866932d5a27a2b1b912b01439905155a09cd6827"
+        "package.json": "a65c3c54809fc1ace3b9105152c987ff8bd0d39daf20bc40cee7bec0448d17f0"
       },
-      "output_hash": "52a2f027fcd3223d465bdebc88a4dbe70231040cf05ade1c9d53a0f45caedfde"
+      "output_hash": "c4e281b64d6670b93b612798a5a4043e40beadba2b3191509f2696d1e31e0627"
     },
     {
       "id": "root-release-identity",
@@ -115,9 +115,9 @@
       "output_path": "README.md",
       "block_id": "root-release-identity",
       "source_hashes": {
-        "pyproject.toml": "d12c2c415c3900d81c888e91d3a8ec1af88af96a701c6de801c37a1e52b4a495"
+        "pyproject.toml": "7ec70d6add21fd175aae9983a90cb4bb8c9a3530946dfbfcd869ce925e390d78"
       },
-      "output_hash": "52a2f027fcd3223d465bdebc88a4dbe70231040cf05ade1c9d53a0f45caedfde"
+      "output_hash": "c4e281b64d6670b93b612798a5a4043e40beadba2b3191509f2696d1e31e0627"
     },
     {
       "id": "script-readme-web-api-routes",
@@ -126,9 +126,9 @@
       "output_path": "docs/usage.md",
       "block_id": "script-readme-web-api-routes",
       "source_hashes": {
-        "contracts/api/web_api.openapi.yaml": "c97830844b65fd8f76cd23688187ca8648835d787d1819045882dea01e1d7b64"
+        "contracts/api/web_api.openapi.yaml": "dce2f2fc4ee1d67b64af56ff50036150501d12ab4af30e7e74abdc45cebb45c8"
       },
-      "output_hash": "4203a15a1ce623a972a6ba31f6a28f55eaa4520db960e7529b165e1bb550e2b3"
+      "output_hash": "859407c6945942c2c8537bf3362827b7343bdd21b515795b602d414148019d29"
     },
     {
       "id": "script-readme-runtime-topology",
@@ -137,13 +137,13 @@
       "output_path": "docs/usage.md",
       "block_id": "script-readme-runtime-topology",
       "source_hashes": {
-        "ops/compose/docker-compose.yml": "9f3f0a6047c30cc93374b41a2b0acbf5563b5b461812efac90e4e6e9da9a693c",
-        "contracts/governance/governance.defaults.env": "cddb6b33f746b32509f8a49af1f11bef945d0eeaf060028da41c726127d68660",
-        "pyproject.toml": "d12c2c415c3900d81c888e91d3a8ec1af88af96a701c6de801c37a1e52b4a495",
-        "package.json": "4b9bfb8aac66c5c9101b56af866932d5a27a2b1b912b01439905155a09cd6827",
-        ".env.example": "32a60792624cd36eb5992b34d9c67c6e6e2a0971a45f3a48370f3b0b720b0aa8"
+        "ops/compose/docker-compose.yml": "dc3cb5483888db244debbdbfe1a770ba0f4a95cc203385b72597171f9b4bb250",
+        "contracts/governance/governance.defaults.env": "a8208b76e93b1f3f083cec62fb3803c7fd8552064a5c9c7c7bdf6b84a63e2c6c",
+        "pyproject.toml": "7ec70d6add21fd175aae9983a90cb4bb8c9a3530946dfbfcd869ce925e390d78",
+        "package.json": "a65c3c54809fc1ace3b9105152c987ff8bd0d39daf20bc40cee7bec0448d17f0",
+        ".env.example": "3d68516d4c3d851b44d9602659073de2b3184a433dce8ab273ec6411cac5b3d4"
       },
-      "output_hash": "4203a15a1ce623a972a6ba31f6a28f55eaa4520db960e7529b165e1bb550e2b3"
+      "output_hash": "859407c6945942c2c8537bf3362827b7343bdd21b515795b602d414148019d29"
     },
     {
       "id": "script-readme-ci-governance-summary",
@@ -152,13 +152,13 @@
       "output_path": "docs/usage.md",
       "block_id": "script-readme-ci-governance-summary",
       "source_hashes": {
-        ".github/workflows/ci.yml": "ca9aba257f6ca2e4e38feef96767e43f47198ad00e09e7e65b637fda95faa6f5",
-        ".github/workflows/reusable-build-runtime-image.yml": "0b79722ad922ec45ce8eb62c2466834855aebb9915f86a8ff65a25b71ebf5793",
-        ".github/workflows/nightly-drift-audit.yml": "485f3ee338c8c951e92047ff1bf600379eebb8a3265c1ded542bd95caad7770c",
+        ".github/workflows/ci.yml": "bd28a3aabc0abf38a0eb8aebdcf93df128bd01fb59cf0328e02454a5e1f3d65c",
+        ".github/workflows/reusable-build-runtime-image.yml": "9016ea2a780a06a2e2e22be26c847b363aad85e5c327a0a8d1d9510e4e45c4f7",
+        ".github/workflows/nightly-drift-audit.yml": "889d0e380b7f654051d9f739ae8b1be29b99ce7f3096197e1a8b1ef549c5d8d3",
         "contracts/governance/required_checks_policy.yaml": "51f9e8cb17df93c3912ae719a6ba95b74f2c666b6b11c79e1728f7002fb3e3b3",
-        "package.json": "4b9bfb8aac66c5c9101b56af866932d5a27a2b1b912b01439905155a09cd6827"
+        "package.json": "a65c3c54809fc1ace3b9105152c987ff8bd0d39daf20bc40cee7bec0448d17f0"
       },
-      "output_hash": "4203a15a1ce623a972a6ba31f6a28f55eaa4520db960e7529b165e1bb550e2b3"
+      "output_hash": "859407c6945942c2c8537bf3362827b7343bdd21b515795b602d414148019d29"
     },
     {
       "id": "script-readme-release-identity",
@@ -167,9 +167,9 @@
       "output_path": "docs/usage.md",
       "block_id": "script-readme-release-identity",
       "source_hashes": {
-        "pyproject.toml": "d12c2c415c3900d81c888e91d3a8ec1af88af96a701c6de801c37a1e52b4a495"
+        "pyproject.toml": "7ec70d6add21fd175aae9983a90cb4bb8c9a3530946dfbfcd869ce925e390d78"
       },
-      "output_hash": "4203a15a1ce623a972a6ba31f6a28f55eaa4520db960e7529b165e1bb550e2b3"
+      "output_hash": "859407c6945942c2c8537bf3362827b7343bdd21b515795b602d414148019d29"
     },
     {
       "id": "script-readme-governance-truth",
@@ -178,15 +178,15 @@
       "output_path": "docs/usage.md",
       "block_id": "script-readme-governance-truth",
       "source_hashes": {
-        "contracts/governance/done_signal_policy.yaml": "16e2fc2add45a68406d6a6077ed7b912fe2406905bf1ff68e967bceeda4bd83c",
-        "contracts/governance/public_readiness_policy.yaml": "fc5821ecc62249926ee5e282d114b63eb844d39e4ec408f8673a7bc162d5ad39",
+        "contracts/governance/done_signal_policy.yaml": "a6b365c662ab50403583d450b49b793f9139e80d00408d34eb2575bdd23f19da",
+        "contracts/governance/public_readiness_policy.yaml": "78970d5d1de5062c3a24e849ef8d784d91a8d7fd08058a366a0f3a93f77fc387",
         "contracts/governance/required_checks_policy.yaml": "51f9e8cb17df93c3912ae719a6ba95b74f2c666b6b11c79e1728f7002fb3e3b3",
-        ".github/workflows/ci.yml": "ca9aba257f6ca2e4e38feef96767e43f47198ad00e09e7e65b637fda95faa6f5",
-        ".github/workflows/pre-commit.yml": "ed0082256d36108f1bdb3d6c66f6f9805295a4f7f738465b0092d0b3fe0199ed",
-        ".github/workflows/live-integration.yml": "87a1d413bc8d92d2103b5d4a6e19cfcb85fdb30e9e753b88a3267607a41d2b92",
-        ".github/workflows/mutation-manual.yml": "c892aa745b913f37a4662e51ecf0c2013dc32faecd1c97d4a59f2d1e808fb101"
+        ".github/workflows/ci.yml": "bd28a3aabc0abf38a0eb8aebdcf93df128bd01fb59cf0328e02454a5e1f3d65c",
+        ".github/workflows/pre-commit.yml": "a0fe1ce10403d06337c179cea08c3b6dc4af4f4338b7ebcae6ef49c044135fd0",
+        ".github/workflows/live-integration.yml": "e2e3197d6bb824f2d6fc847e3a3c3469bbabc1f639e605e242eb286674caf184",
+        ".github/workflows/mutation-manual.yml": "18b357d9b3c4f71612bbd6a1dd657efb8c93a0ed52127a83bd3397fef6e966e9"
       },
-      "output_hash": "4203a15a1ce623a972a6ba31f6a28f55eaa4520db960e7529b165e1bb550e2b3"
+      "output_hash": "859407c6945942c2c8537bf3362827b7343bdd21b515795b602d414148019d29"
     },
     {
       "id": "architecture-web-api-summary",
@@ -195,9 +195,9 @@
       "output_path": "docs/architecture.md",
       "block_id": "architecture-web-api-summary",
       "source_hashes": {
-        "contracts/api/web_api.openapi.yaml": "c97830844b65fd8f76cd23688187ca8648835d787d1819045882dea01e1d7b64"
+        "contracts/api/web_api.openapi.yaml": "dce2f2fc4ee1d67b64af56ff50036150501d12ab4af30e7e74abdc45cebb45c8"
       },
-      "output_hash": "c0cb776be4feeaa4d6517d934e2d4f541ae1a04d66350c7bd82da6b009f710b4"
+      "output_hash": "33340490f1593167453bca062b0115f35e7f6e156209985340d4c3b0bae94944"
     },
     {
       "id": "architecture-runtime-topology",
@@ -206,13 +206,13 @@
       "output_path": "docs/architecture.md",
       "block_id": "architecture-runtime-topology",
       "source_hashes": {
-        "ops/compose/docker-compose.yml": "9f3f0a6047c30cc93374b41a2b0acbf5563b5b461812efac90e4e6e9da9a693c",
-        "contracts/governance/governance.defaults.env": "cddb6b33f746b32509f8a49af1f11bef945d0eeaf060028da41c726127d68660",
-        "pyproject.toml": "d12c2c415c3900d81c888e91d3a8ec1af88af96a701c6de801c37a1e52b4a495",
-        "package.json": "4b9bfb8aac66c5c9101b56af866932d5a27a2b1b912b01439905155a09cd6827",
-        ".env.example": "32a60792624cd36eb5992b34d9c67c6e6e2a0971a45f3a48370f3b0b720b0aa8"
+        "ops/compose/docker-compose.yml": "dc3cb5483888db244debbdbfe1a770ba0f4a95cc203385b72597171f9b4bb250",
+        "contracts/governance/governance.defaults.env": "a8208b76e93b1f3f083cec62fb3803c7fd8552064a5c9c7c7bdf6b84a63e2c6c",
+        "pyproject.toml": "7ec70d6add21fd175aae9983a90cb4bb8c9a3530946dfbfcd869ce925e390d78",
+        "package.json": "a65c3c54809fc1ace3b9105152c987ff8bd0d39daf20bc40cee7bec0448d17f0",
+        ".env.example": "3d68516d4c3d851b44d9602659073de2b3184a433dce8ab273ec6411cac5b3d4"
       },
-      "output_hash": "c0cb776be4feeaa4d6517d934e2d4f541ae1a04d66350c7bd82da6b009f710b4"
+      "output_hash": "33340490f1593167453bca062b0115f35e7f6e156209985340d4c3b0bae94944"
     },
     {
       "id": "architecture-governance-truth",
@@ -221,15 +221,15 @@
       "output_path": "docs/architecture.md",
       "block_id": "architecture-governance-truth",
       "source_hashes": {
-        "contracts/governance/done_signal_policy.yaml": "16e2fc2add45a68406d6a6077ed7b912fe2406905bf1ff68e967bceeda4bd83c",
-        "contracts/governance/public_readiness_policy.yaml": "fc5821ecc62249926ee5e282d114b63eb844d39e4ec408f8673a7bc162d5ad39",
+        "contracts/governance/done_signal_policy.yaml": "a6b365c662ab50403583d450b49b793f9139e80d00408d34eb2575bdd23f19da",
+        "contracts/governance/public_readiness_policy.yaml": "78970d5d1de5062c3a24e849ef8d784d91a8d7fd08058a366a0f3a93f77fc387",
         "contracts/governance/required_checks_policy.yaml": "51f9e8cb17df93c3912ae719a6ba95b74f2c666b6b11c79e1728f7002fb3e3b3",
-        ".github/workflows/ci.yml": "ca9aba257f6ca2e4e38feef96767e43f47198ad00e09e7e65b637fda95faa6f5",
-        ".github/workflows/pre-commit.yml": "ed0082256d36108f1bdb3d6c66f6f9805295a4f7f738465b0092d0b3fe0199ed",
-        ".github/workflows/live-integration.yml": "87a1d413bc8d92d2103b5d4a6e19cfcb85fdb30e9e753b88a3267607a41d2b92",
-        ".github/workflows/mutation-manual.yml": "c892aa745b913f37a4662e51ecf0c2013dc32faecd1c97d4a59f2d1e808fb101"
+        ".github/workflows/ci.yml": "bd28a3aabc0abf38a0eb8aebdcf93df128bd01fb59cf0328e02454a5e1f3d65c",
+        ".github/workflows/pre-commit.yml": "a0fe1ce10403d06337c179cea08c3b6dc4af4f4338b7ebcae6ef49c044135fd0",
+        ".github/workflows/live-integration.yml": "e2e3197d6bb824f2d6fc847e3a3c3469bbabc1f639e605e242eb286674caf184",
+        ".github/workflows/mutation-manual.yml": "18b357d9b3c4f71612bbd6a1dd657efb8c93a0ed52127a83bd3397fef6e966e9"
       },
-      "output_hash": "c0cb776be4feeaa4d6517d934e2d4f541ae1a04d66350c7bd82da6b009f710b4"
+      "output_hash": "33340490f1593167453bca062b0115f35e7f6e156209985340d4c3b0bae94944"
     },
     {
       "id": "open-source-platform-truth",
@@ -238,15 +238,15 @@
       "output_path": "docs/open_source_runbook.md",
       "block_id": "open-source-platform-truth",
       "source_hashes": {
-        "contracts/governance/done_signal_policy.yaml": "16e2fc2add45a68406d6a6077ed7b912fe2406905bf1ff68e967bceeda4bd83c",
-        "contracts/governance/public_readiness_policy.yaml": "fc5821ecc62249926ee5e282d114b63eb844d39e4ec408f8673a7bc162d5ad39",
+        "contracts/governance/done_signal_policy.yaml": "a6b365c662ab50403583d450b49b793f9139e80d00408d34eb2575bdd23f19da",
+        "contracts/governance/public_readiness_policy.yaml": "78970d5d1de5062c3a24e849ef8d784d91a8d7fd08058a366a0f3a93f77fc387",
         "contracts/governance/required_checks_policy.yaml": "51f9e8cb17df93c3912ae719a6ba95b74f2c666b6b11c79e1728f7002fb3e3b3",
-        ".github/workflows/ci.yml": "ca9aba257f6ca2e4e38feef96767e43f47198ad00e09e7e65b637fda95faa6f5",
-        ".github/workflows/pre-commit.yml": "ed0082256d36108f1bdb3d6c66f6f9805295a4f7f738465b0092d0b3fe0199ed",
-        ".github/workflows/live-integration.yml": "87a1d413bc8d92d2103b5d4a6e19cfcb85fdb30e9e753b88a3267607a41d2b92",
-        ".github/workflows/mutation-manual.yml": "c892aa745b913f37a4662e51ecf0c2013dc32faecd1c97d4a59f2d1e808fb101"
+        ".github/workflows/ci.yml": "bd28a3aabc0abf38a0eb8aebdcf93df128bd01fb59cf0328e02454a5e1f3d65c",
+        ".github/workflows/pre-commit.yml": "a0fe1ce10403d06337c179cea08c3b6dc4af4f4338b7ebcae6ef49c044135fd0",
+        ".github/workflows/live-integration.yml": "e2e3197d6bb824f2d6fc847e3a3c3469bbabc1f639e605e242eb286674caf184",
+        ".github/workflows/mutation-manual.yml": "18b357d9b3c4f71612bbd6a1dd657efb8c93a0ed52127a83bd3397fef6e966e9"
       },
-      "output_hash": "590a2ddf45c93e4e0639c4c4a077e725da6fb8c107a7567d7edb484e714a5b2b"
+      "output_hash": "ba1c530fcf26f632f17a7d4339b5e89db6142f7db6fc008d26d1674ae2e119e8"
     },
     {
       "id": "runner-contract-governance-truth",
@@ -256,10 +256,10 @@
       "block_id": "runner-contract-governance-truth",
       "source_hashes": {
         "contracts/governance/required_checks_policy.yaml": "51f9e8cb17df93c3912ae719a6ba95b74f2c666b6b11c79e1728f7002fb3e3b3",
-        ".github/workflows/ci.yml": "ca9aba257f6ca2e4e38feef96767e43f47198ad00e09e7e65b637fda95faa6f5",
-        ".github/workflows/pre-commit.yml": "ed0082256d36108f1bdb3d6c66f6f9805295a4f7f738465b0092d0b3fe0199ed",
-        ".github/workflows/live-integration.yml": "87a1d413bc8d92d2103b5d4a6e19cfcb85fdb30e9e753b88a3267607a41d2b92",
-        ".github/workflows/mutation-manual.yml": "c892aa745b913f37a4662e51ecf0c2013dc32faecd1c97d4a59f2d1e808fb101"
+        ".github/workflows/ci.yml": "bd28a3aabc0abf38a0eb8aebdcf93df128bd01fb59cf0328e02454a5e1f3d65c",
+        ".github/workflows/pre-commit.yml": "a0fe1ce10403d06337c179cea08c3b6dc4af4f4338b7ebcae6ef49c044135fd0",
+        ".github/workflows/live-integration.yml": "e2e3197d6bb824f2d6fc847e3a3c3469bbabc1f639e605e242eb286674caf184",
+        ".github/workflows/mutation-manual.yml": "18b357d9b3c4f71612bbd6a1dd657efb8c93a0ed52127a83bd3397fef6e966e9"
       },
       "output_hash": "633b230e1dba7628f622a01d8a4ed273844a38bd15e88124a914ea2e500d2edc"
     },
@@ -270,9 +270,9 @@
       "output_path": "apps/webui/README.md",
       "block_id": "webui-api-contract",
       "source_hashes": {
-        "contracts/api/web_api.openapi.yaml": "c97830844b65fd8f76cd23688187ca8648835d787d1819045882dea01e1d7b64"
+        "contracts/api/web_api.openapi.yaml": "dce2f2fc4ee1d67b64af56ff50036150501d12ab4af30e7e74abdc45cebb45c8"
       },
-      "output_hash": "8bab781114a7fb0369ed066a739c365d7ba307491ca98c6aaeb95b16c0cf657a"
+      "output_hash": "e88a6ea6d20417fc6be87f05a60fccc8ccbe00b5728b78b254287c5f09739a64"
     }
   ]
 }

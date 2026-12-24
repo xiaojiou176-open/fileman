@@ -194,7 +194,9 @@ def test_check_cache_size_json_output_contains_expected_sections(tmp_path: Path)
     assert "machine_cache" in payload
     assert "workspace_evidence" in payload
     assert "docker_runtime" in payload
-    image_entry = next(entry for entry in payload["docker_runtime"]["entries"] if entry["path_or_object"] == "docker image fileman-ci:local")
+    image_entry = next(
+        entry for entry in payload["docker_runtime"]["entries"] if entry["path_or_object"] == "docker image fileman-ci:local"
+    )
     assert image_entry["policy_size_mb"] > 0
     governance_summary = repo / ".runtime-cache" / "logs" / "runtime-governance" / "summary.json"
     assert governance_summary.exists()

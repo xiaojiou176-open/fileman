@@ -84,7 +84,8 @@ def test_run_webui_task_handles_empty_extra_args_under_set_u() -> None:
 def test_run_webui_task_forwards_skip_install_into_container_command() -> None:
     script = (_repo_root() / "tooling" / "runtime" / "run_webui_task.sh").read_text(encoding="utf-8")
     expected = (
-        'env FILEMAN_COMPOSE_SERVICE=fileman-web-api bash "$ROOT/scripts/container_exec.sh" --label "webui-${TASK}" -- "${CONTAINER_ARGS[@]}"'
+        'env FILEMAN_COMPOSE_SERVICE=fileman-web-api bash "$ROOT/scripts/container_exec.sh" '
+        '--label "webui-${TASK}" -- "${CONTAINER_ARGS[@]}"'
     )
 
     assert 'CONTAINER_ARGS=(bash tooling/runtime/run_webui_task.sh "$TASK")' in script
